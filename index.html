@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savanna HMS - Management Suite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <nav class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">🏨</div>
+                <div>
+                    <div class="logo-text">Savanna HMS</div>
+                    <div class="logo-sub">Management Suite</div>
+                </div>
+            </div>
+            <div class="nav">
+                <div class="nav-section">Core</div>
+                <div class="nav-item active" onclick="nav(this,'dashboard')">
+                    <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h4v4H3zm0 8h4v4H3zm8-8h4v4h-4zm0 8h4v4h-4zm8-8h4v4h-4zm0 8h4v4h-4z"/></svg>
+                    Dashboard
+                </div>
+                <div class="nav-item" onclick="nav(this,'rooms')">
+                    <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                    Rooms & Front Desk
+                </div>
+                <div class="nav-item" onclick="nav(this,'pos')">
+                    <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7H6a2 2 0 00-2 2v9a2 2 0 002 2h9a2 2 0 002-2v-3M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2m-6 0h6"/></svg>
+                    POS Terminal
+                    <span class="nav-badge">3</span>
+                </div>
+                <div class="nav-section">F&B</div>
+                <div class="nav-item" onclick="nav(this,'restaurant')">
+                    <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+                    Restaurant
+                </div>
+                <div class="nav-item" onclick="nav(this,'bar')">
+                    <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    Bar
+                </div>
+                <div class="nav-section">Finance</div>
+                <div class="nav-item" onclick="nav(this,'ledger')">
+                    <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                    Ledger & Reports
+                </div>
+            </div>
+            <div class="sidebar-footer">
+                <div class="user-card">
+                    <div class="avatar">AM</div>
+                    <div class="user-info">
+                        <div class="user-name">Admin Manager</div>
+                        <div class="user-role">Super Admin</div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="main">
+            <div class="topbar">
+                <div class="page-title" id="page-title">Dashboard Overview</div>
+                <div class="topbar-actions">
+                    <div class="date-badge" id="current-time">Loading...</div>
+                    <button class="btn btn-ghost">+ Check-In</button>
+                    <button class="btn btn-primary">+ New Order</button>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="panel active" id="panel-dashboard">
+                    <div class="stat-grid">
+                        <div class="stat-card gold">
+                            <div class="stat-label">Today's Revenue</div>
+                            <div class="stat-value" style="color:var(--gold)">KES 284,560</div>
+                            <div class="stat-change up">↑ 12.4% vs yesterday</div>
+                            <div class="stat-icon">💰</div>
+                        </div>
+                        <div class="stat-card blue">
+                            <div class="stat-label">Occupancy Rate</div>
+                            <div class="stat-value" style="color:var(--blue2)">78%</div>
+                            <div class="stat-change up">↑ 5% vs last week</div>
+                            <div class="stat-icon">🛏️</div>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
